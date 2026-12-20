@@ -12,7 +12,7 @@ int main()
     std::string password;
     std::cout << "¬ведите пароль: ";
     if (!std::getline(std::cin, password)) {
-        std::cerr << "ошибка\n";
+        std::cerr << "ќшибка\n";
         return 1;
     }
 
@@ -20,9 +20,9 @@ int main()
     const bool ok = checkPassword(password, violations);
 
     if (ok) {
-        std::cout << "пароль надЄжен\n";
+        std::cout << "ѕароль надЄжен\n";
     } else {
-        std::cout << "пароль не подходит\n";
+        std::cout << "ѕароль не подходит\n";
         for (std::size_t i = 0; i < violations.size(); ++i) {
             std::cout << " - " << violations[i] << '\n';
         }
