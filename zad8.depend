@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1797789564 source:z:\my_pro_c++\zad8\password.cpp
+	"password.h"
+
+1797789564 z:\my_pro_c++\zad8\password.h
+	<string>
+	<vector>
+
