@@ -51,7 +51,7 @@ bool checkPassword(const std::string& password, std::vector<std::string>& violat
         violations.push_back("длина меньше 8 символов");
     }
     if (!hasDigit) {
-        violations.push_back("нет ни одной цифры");
+        violations.push_back("нехватает цифры");
     }
     if (!hasUpper) {
         violations.push_back("нет ни одной заглавной буквы");
